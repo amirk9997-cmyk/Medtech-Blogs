@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedDevice Insights - Leading Medical Device Industry Blog</title>
+    <meta name="description" content="Your trusted source for medical device industry news, regulations, innovations, and expert insights.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <div class="header__logo">
+                    <h1>MedDevice Insights</h1>
+                </div>
+
+                <nav class="nav" id="mainNav">
+                    <ul class="nav__list">
+                        <li><a href="#home" class="nav__link">Home</a></li>
+                        <li class="nav__dropdown">
+                            <a href="#" class="nav__link">Categories</a>
+                            <div class="nav__dropdown-content">
+                                <a href="#" data-category="industry-data">Industry Data Points</a>
+                                <a href="#" data-category="regulation">Regulation & Compliance</a>
+                                <a href="#" data-category="innovation">Innovation & Technology</a>
+                                <a href="#" data-category="manufacturing">Manufacturing Process</a>
+                                <a href="#" data-category="iso-standards">ISO Standards</a>
+                                <a href="#" data-category="business">Business Intelligence</a>
+                                <a href="#" data-category="safety">Safety & Quality</a>
+                                <a href="#" data-category="recalls">Recalls & Alerts</a>
+                                <a href="#" data-category="surveillance">Post Market Surveillance</a>
+                                <a href="#" data-category="investments">Investments & M&A</a>
+                                <a href="#" data-category="global">Global Framework</a>
+                                <a href="#" data-category="infrastructure">Infrastructure Development</a>
+                            </div>
+                        </li>
+                        <li><a href="#interviews" class="nav__link">Interviews</a></li>
+                        <li><a href="#about" class="nav__link">About</a></li>
+                        <li><a href="#contact" class="nav__link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="header__actions">
+                    <div class="search">
+                        <input type="text" class="search__input" placeholder="Search articles..." id="searchInput">
+                        <button class="search__btn" id="searchBtn">🔍</button>
+                    </div>
+                    <button class="btn btn--primary consultation-btn" id="consultationBtn">Book Consultation</button>
+                </div>
+
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero__content">
+                <div class="hero__text">
+                    <h2 class="hero__title">Leading Medical Device Industry Intelligence</h2>
+                    <p class="hero__subtitle">Stay ahead with expert insights on regulations, innovations, market trends, and critical industry developments</p>
+                    <div class="hero__actions">
+                        <button class="btn btn--primary">Explore Articles</button>
+                        <button class="btn btn--secondary consultation-btn">Get Expert Consultation</button>
+                    </div>
+                </div>
+                <div class="hero__featured">
+                    <div class="featured-article">
+                        <div class="featured-article__image">
+                            <div class="image-placeholder">📱🔬</div>
+                        </div>
+                        <div class="featured-article__content">
+                            <span class="article-category article-category--regulation">Featured Article</span>
+                            <h3>FDA Approves Revolutionary AI-Powered Diagnostic Device</h3>
+                            <p>The FDA has granted breakthrough device designation to a new AI-powered diagnostic tool that promises to transform early disease detection...</p>
+                            <div class="article-meta">
+                                <span class="article-author">By Dr. Sarah Chen</span>
+                                <span class="article-date">Aug 25, 2025</span>
+                                <span class="article-read-time">5 min read</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filters">
+        <div class="container">
+            <div class="filters__content">
+                <h3>Browse by Category</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="all">All Articles</button>
+                    <button class="filter-btn" data-category="regulation">Regulation</button>
+                    <button class="filter-btn" data-category="innovation">Innovation</button>
+                    <button class="filter-btn" data-category="industry-data">Market Data</button>
+                    <button class="filter-btn" data-category="iso-standards">ISO Standards</button>
+                    <button class="filter-btn" data-category="safety">Safety</button>
+                    <button class="filter-btn" data-category="recalls">Recalls</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Grid -->
+    <main class="main">
+        <div class="container">
+            <section class="articles-section">
+                <h2 class="section-title">Latest Articles</h2>
+                <div class="articles-grid" id="articlesGrid">
+                    <!-- Articles will be populated by JavaScript -->
+                </div>
+                <div class="load-more">
+                    <button class="btn btn--secondary" id="loadMoreBtn">Load More Articles</button>
+                </div>
+            </section>
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <!-- Newsletter Signup -->
+                <div class="widget newsletter-widget">
+                    <h3>Stay Updated</h3>
+                    <p>Get the latest medical device industry insights delivered to your inbox.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn--primary">Subscribe</button>
+                    </form>
+                </div>
+
+                <!-- Popular Articles -->
+                <div class="widget popular-widget">
+                    <h3>Most Read</h3>
+                    <div class="popular-articles">
+                        <article class="popular-article">
+                            <h4>ISO 13485:2016 Implementation Guide</h4>
+                            <span class="popular-meta">15,420 views</span>
+                        </article>
+                        <article class="popular-article">
+                            <h4>Medical Device Cybersecurity Framework</h4>
+                            <span class="popular-meta">12,890 views</span>
+                        </article>
+                        <article class="popular-article">
+                            <h4>Post-Market Surveillance Best Practices</h4>
+                            <span class="popular-meta">11,650 views</span>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Advertisement Space -->
+                <div class="widget ad-widget">
+                    <h4>Partners & Sponsors</h4>
+                    <div class="ad-placeholder">
+                        <p>Advertisement Space</p>
+                        <p>Promote your medical device services here</p>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Interview Section -->
+    <section class="interviews-section" id="interviews">
+        <div class="container">
+            <h2 class="section-title">Expert Interviews</h2>
+            <div class="interviews-grid">
+                <div class="interview-card">
+                    <div class="interview-video">
+                        <div class="video-placeholder">🎥</div>
+                        <div class="play-button">▶️</div>
+                    </div>
+                    <div class="interview-content">
+                        <h3>The Future of Minimally Invasive Surgery</h3>
+                        <p class="interview-guest">Dr. Patricia Singh, Chief Innovation Officer at MedTech Solutions</p>
+                        <div class="interview-meta">
+                            <span>45 min</span>
+                            <span>Aug 15, 2025</span>
+                        </div>
+                        <p>Discussion on robotics and AI integration in surgical procedures and their impact on patient outcomes.</p>
+                    </div>
+                </div>
+
+                <div class="interview-card">
+                    <div class="interview-video">
+                        <div class="video-placeholder">🎙️</div>
+                        <div class="play-button">▶️</div>
+                    </div>
+                    <div class="interview-content">
+                        <h3>Regulatory Harmonization Across Global Markets</h3>
+                        <p class="interview-guest">John Matthews, Former FDA Director</p>
+                        <div class="interview-meta">
+                            <span>38 min</span>
+                            <span>Aug 10, 2025</span>
+                        </div>
+                        <p>Insights into international regulatory alignment and strategies for global market access.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h3>MedDevice Insights</h3>
+                    <p>Your trusted source for medical device industry intelligence, regulatory updates, and market insights.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+
+                <div class="footer__section">
+                    <h4>Categories</h4>
+                    <ul class="footer__links">
+                        <li><a href="#">Regulation & Compliance</a></li>
+                        <li><a href="#">Innovation & Technology</a></li>
+                        <li><a href="#">Market Analysis</a></li>
+                        <li><a href="#">Safety & Quality</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__section">
+                    <h4>Services</h4>
+                    <ul class="footer__links">
+                        <li><a href="#">Regulatory Consulting</a></li>
+                        <li><a href="#">Market Research</a></li>
+                        <li><a href="#">Quality Management</a></li>
+                        <li><a href="#">Expert Interviews</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__section">
+                    <h4>Contact</h4>
+                    <div class="contact-info">
+                        <p>Email: info@meddeviceinsights.com</p>
+                        <p>Phone: +1 (555) 123-4567</p>
+                        <button class="btn btn--secondary consultation-btn">Book Consultation</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2025 MedDevice Insights. All rights reserved.</p>
+                <div class="footer__bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Consultation Modal -->
+    <div class="modal" id="consultationModal">
+        <div class="modal__content">
+            <div class="modal__header">
+                <h3>Book a Consultation</h3>
+                <button class="modal__close" id="modalClose">&times;</button>
+            </div>
+            <div class="modal__body">
+                <form class="consultation-form" id="consultationForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="company">Company</label>
+                        <input type="text" id="company" name="company">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="serviceInterest">Service Interest</label>
+                        <select id="serviceInterest" name="serviceInterest">
+                            <option value="">Select a service</option>
+                            <option value="regulatory">Regulatory Strategy</option>
+                            <option value="quality">Quality Management Systems</option>
+                            <option value="market-access">Market Access Consulting</option>
+                            <option value="clinical">Clinical Trial Design</option>
+                            <option value="product-dev">Product Development</option>
+                            <option value="compliance">Compliance Auditing</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tell us about your needs..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
